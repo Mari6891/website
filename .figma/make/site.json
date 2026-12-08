@@ -1,0 +1,19 @@
+{
+  "title": "Mari Mar — Coach & Advisor",
+  "description": "Coaching and strategic advisory for people navigating change, responsibility and new beginnings.",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "./favicon.png"
+  },
+  "openGraph": {
+    "image": "./teal-desk-hero.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
+
