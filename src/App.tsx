@@ -100,7 +100,7 @@ function SocialLinks({ dark = false }: { dark?: boolean }) {
 function HomePage() {
   return (
     <main className="home-shell">
-      <img className="home-image" src={asset('teal-desk-hero.png')} alt="" />
+      <img className="home-image" src={asset('mentifexa-bg.png')} alt="" />
       <div className="home-shade" />
       <section className="home-panel" aria-label="Welcome and navigation">
         <div className="home-intro">
