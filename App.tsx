@@ -264,7 +264,7 @@ function InsidePage() {
             <p>How I work</p>
           </div>
           <div className="approach-image tile-cut">
-            <img src={asset('teal-desk-hero.png')} alt="" />
+            <img src={asset('mentifexa-bg.png')} alt="" />
             <span>Listen</span>
           </div>
           <div className="approach-tile tile-cut pale">
