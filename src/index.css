@@ -776,7 +776,9 @@
 
 .booking-panel {
   align-self: center;
-  background: rgb(4 43 39 / 0.72);
+  background:
+    linear-gradient(rgba(4, 43, 39, 0.48), rgba(4, 43, 39, 0.48)),
+    url('/layout-bg.png') center / cover no-repeat;
   border: 1px solid rgb(255 255 255 / 0.55);
   padding: clamp(1.5rem, 4vw, 3rem);
 }
