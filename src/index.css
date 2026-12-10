@@ -777,14 +777,15 @@
 .booking-panel {
   align-self: center;
   background:
-    linear-gradient(rgba(4, 43, 39, 0.48), rgba(4, 43, 39, 0.48)),
+    linear-gradient(rgba(255, 253, 240, 0.72), rgba(255, 253, 240, 0.72)),
     url('/layout-bg.png') center / cover no-repeat;
-  border: 1px solid rgb(255 255 255 / 0.55);
+  border: 1px solid rgb(20 17 63 / 0.28);
+  color: var(--ink);
   padding: clamp(1.5rem, 4vw, 3rem);
 }
 
 .booking-label {
-  color: #ffd21c;
+  color: var(--teal);
   font-family: 'Instrument Serif', serif;
   font-size: 1.5rem;
   font-style: italic;
@@ -793,8 +794,8 @@
 
 .booking-panel > a {
   align-items: center;
-  border-bottom: 1px solid rgb(255 255 255 / 0.55);
-  border-top: 1px solid rgb(255 255 255 / 0.55);
+  border-bottom: 1px solid rgb(20 17 63 / 0.32);
+  border-top: 1px solid rgb(20 17 63 / 0.32);
   display: grid;
   gap: 1rem;
   grid-template-columns: 1fr auto auto;
