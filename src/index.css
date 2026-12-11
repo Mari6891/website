@@ -138,12 +138,11 @@
   font-weight: 600;
   justify-content: space-between;
   padding: 1.05rem 0.2rem;
-  transition: color 180ms ease, padding 180ms ease;
+  transition: color 180ms ease;
 }
 
 .home-menu a:hover {
   color: #ffd21c;
-  padding-left: 0.75rem;
 }
 
 .home-scroll {
