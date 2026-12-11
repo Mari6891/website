@@ -73,15 +73,6 @@
   z-index: 1;
 }
 
-.home-panel::before {
-  background: url('/layout-bg.png') center / cover no-repeat;
-  content: '';
-  inset: 0;
-  opacity: 0.75;
-  position: absolute;
-  z-index: 0;
-}
-
 .home-panel > * {
   position: relative;
   z-index: 1;
