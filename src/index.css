@@ -60,7 +60,8 @@
 }
 
 .home-panel {
-  background: linear-gradient(105deg, rgb(6 55 49 / 0.94), rgb(7 61 54 / 0.88));
+  background: transparent;
+  isolation: isolate;
   display: grid;
   gap: clamp(2rem, 5vw, 6rem);
   margin: clamp(2rem, 7vh, 5rem) auto;
@@ -69,6 +70,20 @@
   padding: clamp(2rem, 4vw, 4.5rem);
   position: relative;
   width: min(88%, 1120px);
+  z-index: 1;
+}
+
+.home-panel::before {
+  background: url('/layout-bg.png') center / cover no-repeat;
+  content: '';
+  inset: 0;
+  opacity: 0.75;
+  position: absolute;
+  z-index: 0;
+}
+
+.home-panel > * {
+  position: relative;
   z-index: 1;
 }
 
@@ -776,12 +791,26 @@
 
 .booking-panel {
   align-self: center;
-  background:
-    linear-gradient(rgba(255, 253, 240, 0.72), rgba(255, 253, 240, 0.72)),
-    url('/layout-bg.png') center / cover no-repeat;
+  background: transparent;
   border: 1px solid rgb(20 17 63 / 0.28);
   color: var(--ink);
+  isolation: isolate;
+  overflow: hidden;
   padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.booking-panel::before {
+  background: url('/layout-bg.png') center / cover no-repeat;
+  content: '';
+  inset: 0;
+  opacity: 0.75;
+  position: absolute;
+  z-index: 0;
+}
+
+.booking-panel > * {
+  position: relative;
+  z-index: 1;
 }
 
 .booking-label {
