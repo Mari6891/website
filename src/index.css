@@ -183,7 +183,7 @@
 }
 
 .inside-page {
-  background: #f6f5f1;
+  background: url('/layout-bg.png') center top / cover fixed no-repeat;
   overflow: hidden;
 }
 
@@ -275,8 +275,7 @@
 .fit-section,
 .about-section,
 .stories-section {
-  background:
-    linear-gradient(115deg, rgb(81 220 208 / 0.86), rgb(105 180 229 / 0.72) 62%, rgb(255 224 215 / 0.72));
+  background: transparent;
 }
 
 .fit-section {
@@ -420,7 +419,7 @@
 }
 
 .blog-section {
-  background: #f6f5f1;
+  background: transparent;
   padding: clamp(5rem, 9vw, 8rem) clamp(1.2rem, 7vw, 7rem);
 }
 
@@ -596,7 +595,7 @@
 }
 
 .approach-section {
-  background: #f6f5f1;
+  background: transparent;
   padding: clamp(4rem, 8vw, 7rem) clamp(1.2rem, 6vw, 6rem);
 }
 
@@ -695,7 +694,7 @@
 }
 
 .offer-section {
-  background: var(--cream);
+  background: transparent;
   padding: clamp(5rem, 9vw, 8rem) clamp(1.2rem, 7vw, 7rem);
 }
 
