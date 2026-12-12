@@ -183,7 +183,7 @@
 }
 
 .inside-page {
-  background: url('/layout-bg.png') center top / cover fixed no-repeat;
+  background: url('/muster-bg.png') center top / cover fixed no-repeat;
   overflow: hidden;
 }
 
@@ -789,7 +789,7 @@
 }
 
 .booking-panel::before {
-  background: url('/layout-bg.png') center / cover no-repeat;
+  background: url('/muster-bg.png') center / cover no-repeat;
   content: '';
   inset: 0;
   opacity: 0.75;
