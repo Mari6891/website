@@ -335,60 +335,83 @@
 
 .fit-grid {
   display: grid;
-  gap: 2.6rem;
-  margin: clamp(4rem, 7vw, 6rem) auto 0;
+  gap: clamp(0.85rem, 1.5vw, 1.35rem);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: clamp(125px, 15vw, 190px);
+  margin: clamp(2.5rem, 5vw, 4rem) auto 0;
   max-width: 1200px;
 }
 
 .fit-card {
-  background: var(--cream);
-  border: 2px solid var(--ink);
-  border-radius: 30px;
-  min-height: 380px;
-  padding: 4.5rem 1.6rem 2rem;
+  background: rgba(248, 237, 245, 0.88);
+  border: 1px solid rgba(181, 69, 137, 0.42);
+  box-shadow: 0 10px 28px rgba(83, 39, 72, 0.055);
+  min-width: 0;
+  overflow: hidden;
   position: relative;
-  text-align: center;
 }
 
-.fit-icon {
+.fit-card-1 { grid-column: 1 / span 2; grid-row: 1; }
+.fit-card-2 { grid-column: 3; grid-row: 1 / span 2; }
+.fit-card-3 { grid-column: 4; grid-row: 1 / span 2; }
+.fit-card-4 { grid-column: 1; grid-row: 2 / span 2; }
+.fit-card-5 { grid-column: 2; grid-row: 2 / span 2; }
+
+.fit-card-number {
   align-items: center;
-  border: 2px solid var(--ink);
-  border-radius: 50%;
-  display: flex;
+  background: rgba(248, 237, 245, 0.94);
+  border: 1px solid rgba(181, 69, 137, 0.38);
+  border-radius: 999px;
+  color: #a52c72;
+  display: inline-flex;
   font-family: 'Instrument Serif', serif;
-  font-size: 2.2rem;
-  height: 104px;
+  font-size: 1.05rem;
+  font-style: italic;
+  height: 2.35rem;
   justify-content: center;
-  left: 50%;
+  left: 1rem;
   position: absolute;
-  top: -52px;
-  transform: translateX(-50%);
-  width: 104px;
+  top: 1rem;
+  width: 2.35rem;
+  z-index: 1;
 }
 
-.card-number {
-  color: rgb(20 17 63 / 0.42);
-  font-size: 0.7rem;
-  letter-spacing: 0.16em;
+.fit-card-visual {
+  background: radial-gradient(ellipse at 18% 18%, rgba(222, 160, 188, 0.17), transparent 42%), linear-gradient(145deg, rgba(255, 253, 250, 0.68), rgba(233, 218, 231, 0.42));
+  height: 100%;
+  min-height: 100%;
+  width: 100%;
 }
 
-.fit-card h2 {
-  font-size: clamp(1.6rem, 2.5vw, 2.25rem);
-  font-weight: 700;
-  letter-spacing: -0.045em;
-  line-height: 0.95;
-  margin: 1.5rem auto;
-  max-width: 290px;
+.fit-card-2 .fit-card-visual, .fit-card-4 .fit-card-visual {
+  background: radial-gradient(ellipse at 80% 75%, rgba(169, 161, 211, 0.18), transparent 48%), linear-gradient(155deg, rgba(255, 253, 250, 0.7), rgba(238, 224, 235, 0.48));
 }
 
-.fit-card p {
-  border-top: 2px solid var(--ink);
-  font-size: 0.95rem;
-  line-height: 1.5;
-  margin: 0 -1.6rem;
-  padding: 1.5rem 1.6rem 0;
+.fit-card-3 .fit-card-visual, .fit-card-5 .fit-card-visual {
+  background: radial-gradient(ellipse at 25% 80%, rgba(222, 160, 188, 0.17), transparent 46%), linear-gradient(135deg, rgba(246, 239, 248, 0.72), rgba(255, 251, 247, 0.62));
 }
 
+.fit-test-card {
+  background: rgba(248, 237, 245, 0.94);
+  border: 1px solid rgba(181, 69, 137, 0.48);
+  box-shadow: 0 10px 28px rgba(83, 39, 72, 0.07);
+  color: #292c4a;
+  display: flex;
+  flex-direction: column;
+  grid-column: 3 / span 2;
+  grid-row: 3;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(1.1rem, 2.2vw, 2rem);
+}
+
+.fit-test-eyebrow { color: #a52c72; font-family: 'Instrument Serif', serif; font-size: 1rem; font-style: italic; margin-bottom: 0.45rem; }
+.fit-test-card h2 { color: #a52270; font-family: 'Instrument Serif', serif; font-size: clamp(1.7rem, 2.5vw, 2.5rem); font-style: italic; font-weight: 400; line-height: 1.05; }
+.fit-test-lead { font-size: 0.9rem; font-weight: 600; margin-top: 0.65rem; }
+.fit-test-copy, .fit-test-contact p { font-size: 0.82rem; line-height: 1.5; margin-top: 0.35rem; }
+.fit-test-link, .fit-test-contact a { align-items: center; color: #a52c72; display: inline-flex; font-size: 0.76rem; font-weight: 700; gap: 0.45rem; letter-spacing: 0.1em; margin-top: 0.8rem; text-transform: uppercase; width: fit-content; }
+.fit-test-contact { border-top: 1px solid rgba(181, 69, 137, 0.38); margin-top: 1rem; padding-top: 0.8rem; }
+.fit-test-contact h3 { color: #292c4a; font-family: 'Instrument Serif', serif; font-size: clamp(1.15rem, 1.6vw, 1.55rem); font-style: italic; font-weight: 400; line-height: 1.1; }
 .fit-note {
   font-family: 'Instrument Serif', serif;
   font-size: clamp(1.3rem, 2vw, 1.8rem);
@@ -1122,9 +1145,13 @@
     display: none;
   }
 
-  .fit-grid {
-    gap: 5rem;
-  }
+  .fit-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 170px; gap: 0.8rem; }
+  .fit-card-1 { grid-column: 1 / span 2; grid-row: 1; }
+  .fit-card-2 { grid-column: 1; grid-row: 2 / span 2; }
+  .fit-card-3 { grid-column: 2; grid-row: 2 / span 2; }
+  .fit-card-4 { grid-column: 1; grid-row: 4 / span 2; }
+  .fit-card-5 { grid-column: 2; grid-row: 4 / span 2; }
+  .fit-test-card { grid-column: 1 / span 2; grid-row: 6; min-height: 280px; }
 
   .about-photo-wrap {
     margin-top: 1.5rem;
