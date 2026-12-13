@@ -407,6 +407,109 @@
   margin-top: 2.5rem;
 }
 
+
+/* Editorial interview styling */
+.interview-copy {
+  color: #482044;
+  max-width: 900px;
+}
+
+.interview-copy > .eyebrow {
+  color: #a52c72;
+  font-family: 'Instrument Serif', serif;
+  font-size: 1.2rem;
+  font-style: italic;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.7rem;
+}
+
+.interview-copy h2 {
+  border-bottom: 2px solid #bd4b91;
+  color: #a52270;
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(2.7rem, 4.5vw, 4.8rem);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  padding-bottom: 1.2rem;
+}
+
+.interview-body {
+  align-items: start;
+  column-gap: clamp(1.3rem, 2.4vw, 2.5rem);
+  margin-top: 1.7rem;
+}
+
+.interview-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.45rem;
+  min-width: 0;
+}
+
+.interview-column + .interview-column {
+  border-left: 1px solid rgb(181 69 137 / 0.35);
+  padding-left: clamp(1.2rem, 2.2vw, 2.2rem);
+}
+
+.interview-item {
+  border-bottom: 1px solid rgb(181 69 137 / 0.42);
+  padding-bottom: 1.2rem;
+}
+
+.interview-item h3 {
+  color: #bd347f;
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(1.45rem, 1.8vw, 2rem);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.12;
+  margin: 0 0 0.65rem;
+}
+
+.interview-item p {
+  color: #482044;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  margin: 0 0 0.7rem;
+}
+
+.interview-item p:last-child {
+  margin-bottom: 0;
+}
+
+.interview-highlight {
+  border: 0;
+  color: #b52e82;
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(1.8rem, 2.5vw, 2.5rem);
+  font-style: italic;
+  line-height: 1.15;
+  margin: 2rem 0 0;
+  text-align: center;
+}
+
+.interview-copy .text-link {
+  color: #a52c72;
+}
+
+@media (max-width: 759px) {
+  .interview-body {
+    grid-template-columns: 1fr;
+    row-gap: 1.5rem;
+  }
+
+  .interview-column + .interview-column {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .interview-copy h2 {
+    font-size: clamp(2.5rem, 11vw, 3.8rem);
+  }
+}
+
 .text-link {
   align-items: center;
   display: inline-flex;
