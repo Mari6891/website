@@ -199,7 +199,7 @@ function InsidePage() {
           </div>
         </div>
         <div className="about-copy interview-copy">
-          <p className="eyebrow">РАЗГОВОР О ЖИЗНИ И РАБОТЕ</p>
+          <p className="eyebrow">Обо мне</p>
           <h2>Интервью с Menti Fexa</h2>
           <div className="about-body interview-body">
             <div className="interview-column">
@@ -246,7 +246,6 @@ function InsidePage() {
               </article>
             </div>
           </div>
-          <blockquote className="interview-highlight">«Не идеальная, а очень даже живая».</blockquote>
           <a className="text-link" href="#inside/contact">Написать мне <Arrow diagonal /></a>
         </div>
       </section>
