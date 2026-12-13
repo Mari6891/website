@@ -192,7 +192,7 @@ function InsidePage() {
 
       <section className="about-section content-section" id="about">
         <div className="about-photo-wrap">
-          <img src={asset('mara-portrait.png')} alt="Mari Mar, coach and advisor" />
+          <img src={asset('Mari face.jpeg')} alt="Mari Mar, coach and advisor" />
           <div className="about-quote">
             <span>I am…</span>
             <p>curious about the moment uncertainty turns into possibility.</p>
@@ -278,7 +278,7 @@ function InsidePage() {
             <p>We name what matters and gently challenge what no longer serves.</p>
           </div>
           <div className="approach-image tile-cut">
-            <img src={asset('mara-portrait.png')} alt="" />
+            <img src={asset('Mari face.jpeg')} alt="" />
             <span>Notice</span>
           </div>
           <div className="approach-tile tile-cut green">
