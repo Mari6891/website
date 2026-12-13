@@ -198,20 +198,56 @@ function InsidePage() {
             <p>curious about the moment uncertainty turns into possibility.</p>
           </div>
         </div>
-        <div className="about-copy">
-          <p className="eyebrow">A little about me</p>
-          <h2>Holding space for what wants to become clear.</h2>
-          <div className="about-body">
-            <p>
-              I’m Mari, a coach and advisor based in Berlin. I work with people navigating responsibility, change and new
-              beginnings — moments when the old answers no longer fit and the new ones are not yet fully formed.
-            </p>
-            <p>
-              My approach brings together systemic coaching, strategic thinking and a deep respect for the knowledge you
-              already carry. I listen closely, ask honest questions and help turn understanding into movement.
-            </p>
+        <div className="about-copy interview-copy">
+          <p className="eyebrow">РАЗГОВОР О ЖИЗНИ И РАБОТЕ</p>
+          <h2>Интервью с Menti Fexa</h2>
+          <div className="about-body interview-body">
+            <div className="interview-column">
+              <article className="interview-item">
+                <h3>Расскажите о себе.</h3>
+                <p>Родилась и выросла на просторах бывшего Советского Союза. Уехала на Запад за большой мечтой, а в итоге осталась здесь, потому что обзавелась семьёй.</p>
+                <p>Мой профессиональный интерес начался с психологии, а позже привёл меня и к социологии. И чем глубже я погружалась в эти науки, тем яснее понимала: человек редко бывает просто самим собой. Мы ведь даже наедине с собой редко бываем по-настоящему одни: в голове продолжаются разговоры, звучат чужие голоса, живут ожидания и оценки. А большую часть жизни мы проживаем себя в обществе, в отношениях внутри больших и малых групп. Поэтому работать с человеком в отрыве от его социальной системы — всё равно что выращивать растение в парнике.</p>
+              </article>
+              <article className="interview-item">
+                <h3>Поведайте о своём опыте работы.</h3>
+                <p>Уже более 12 лет я работаю с людьми индивидуально в сфере психосоциального консультирования, а также провожу групповые занятия в самых разных форматах: от личностного роста до тренинга профессиональных навыков.</p>
+                <p>Сейчас мне особенно интересно направление развития профессиональных команд: как выстраивать взаимодействие по-новому, создавать пространство для сотрудничества и раскрывать потенциал людей внутри организаций. Провожу тренинги и воркшопы. Также я разрабатываю индивидуальные программы работы над собой по собственным методикам. Разумеется, испробованным прежде всего на себе.</p>
+              </article>
+              <article className="interview-item">
+                <h3>У вас есть мечта?</h3>
+                <p>У меня их много! Я вообще мечтательница. И некоторые из них даже сбываются.</p>
+              </article>
+            </div>
+            <div className="interview-column">
+              <article className="interview-item">
+                <h3>Ваши сильные стороны?</h3>
+                <p>Умение быть слабой и уязвимой. И, конечно же, гибкость.</p>
+              </article>
+              <article className="interview-item">
+                <h3>Самый большой провал?</h3>
+                <p>Развод. Он же оказался моей самой большой взлётной полосой.</p>
+              </article>
+              <article className="interview-item">
+                <h3>Какой жизненный урок оказался действительно важным?</h3>
+                <p>Научиться смирению и принять тёмные стороны — свои и этого мира.</p>
+              </article>
+              <article className="interview-item">
+                <h3>А вы сами тоже работаете над собой или уже идеальная?</h3>
+                <p>Конечно! Хотя сейчас я скорее дисциплинирую себя. И рада, что не идеальная, а очень даже живая. Всё ещё порой удивляю саму себя. Пусть не всегда позитивно, зато какой сюрприз!</p>
+              </article>
+              <article className="interview-item">
+                <h3>Да? Тогда расскажите о своих недостатках.</h3>
+                <p>Не хочу. Просто поверьте на слово — у меня они тоже есть. Хотя, пожалуй, один всё-таки поведаю: непунктуальность.</p>
+              </article>
+              <article className="interview-item">
+                <h3>Хобби?</h3>
+                <p>Писать! Метафорические сказки — некоторые из них я публикую здесь. Ещё веду блог и готовлю к публикации книгу.</p>
+                <p>А ещё люблю креативить, танцевать, учиться и пробовать что-то новое. В общем, сидеть на месте — не мой конёк.</p>
+              </article>
+            </div>
           </div>
-          <a className="text-link" href="#inside/contact">Write to me <Arrow diagonal /></a>
+          <blockquote className="interview-highlight">«Не идеальная, а очень даже живая».</blockquote>
+          <a className="text-link" href="#inside/contact">Написать мне <Arrow diagonal /></a>
         </div>
       </section>
 
