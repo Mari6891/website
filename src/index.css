@@ -372,23 +372,23 @@
 .about-quote {
   background: rgba(248, 237, 245, 0.90);
   border: 1px solid rgba(181, 69, 137, 0.22);
-  bottom: -45px;
+  bottom: -62px;
   box-shadow: 0 12px 34px rgba(83, 39, 72, 0.07);
   color: #bd347f;
-  min-height: 190px;
-  padding: 1.4rem;
+  min-height: 165px;
+  padding: 1.15rem;
   position: absolute;
-  right: -90px;
-  width: 70%;
+  right: -112px;
+  width: 63%;
   backdrop-filter: blur(3px);
 }
 
 .about-quote p {
   color: #bd347f;
   font-family: 'Instrument Serif', serif;
-  font-size: clamp(1.45rem, 1.8vw, 2rem);
+  font-size: clamp(1.25rem, 1.55vw, 1.7rem);
   font-style: italic;
-  line-height: 1.25;
+  line-height: 1.22;
   margin: 0;
 }
 
