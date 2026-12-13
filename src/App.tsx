@@ -194,7 +194,7 @@ function InsidePage() {
         <div className="about-photo-wrap">
           <img src={asset('Mari face.jpeg')} alt="Mari Mar, coach and advisor" />
           <div className="about-quote">
-            <p>Экспериментатор по натуре, реформатор по духу. Сначала проверяю на себе, потом предлагаю другим.</p>
+            <p>Исследователь по натуре, реформатор по духу. Сначала проверяю на себе, потом предлагаю другим.</p>
           </div>
         </div>
         <div className="about-copy interview-copy">
