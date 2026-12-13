@@ -411,8 +411,13 @@
 
 /* Editorial interview styling */
 .interview-copy {
-  color: #482044;
+  background: rgba(248, 237, 245, 0.90);
+  border: 1px solid rgba(181, 69, 137, 0.22);
+  box-shadow: 0 12px 34px rgba(83, 39, 72, 0.07);
+  color: #292c4a;
   max-width: 900px;
+  padding: clamp(1.25rem, 2.4vw, 2.25rem);
+  backdrop-filter: blur(3px);
 }
 
 .interview-copy > .eyebrow {
@@ -470,7 +475,7 @@
 }
 
 .interview-item p {
-  color: #482044;
+  color: #292c4a;
   font-size: 0.94rem;
   line-height: 1.62;
   margin: 0 0 0.7rem;
