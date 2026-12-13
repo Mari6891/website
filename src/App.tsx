@@ -104,15 +104,17 @@ function HomePage() {
       <div className="home-shade" />
       <section className="home-panel" aria-label="Welcome and navigation">
         <div className="home-intro">
-          <p className="home-kicker">Welcome to my blog and personal homepage</p>
-          <div className="mt-auto">
-            <h1 className="home-name">
-              Mari
-              <span>Mar</span>
-            </h1>
-            <p className="home-role">Coach · Advisor · Thinking partner</p>
-            <SocialLinks dark />
+          <div className="home-brand">
+            <p className="home-kicker">Добро пожаловать в пространство осознанных перемен</p>
+            <h1 className="home-name">MENTI FEXA</h1>
+            <p className="home-role">КОУЧ <span>✦</span> ТРЕНЕР МЫШЛЕНИЯ <span>✦</span> МОЗГОВПРАВ</p>
+            <div className="home-message">
+              <h2>Иногда пора перестать ждать знака свыше.</h2>
+              <p className="home-message-italic">И наконец-то сделать тот самый шаг.</p>
+              <p className="home-message-description">Коучинг, психологическое консультирование и немного волшебного пенделя для тех, кто готов менять свою жизнь, а не только красиво об этом размышлять.</p>
+            </div>
           </div>
+          <SocialLinks dark />
         </div>
         <nav className="home-menu" aria-label="Main navigation">
           {menuItems.map(([label, id]) => (
