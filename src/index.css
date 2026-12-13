@@ -1078,6 +1078,10 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .fit-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
   .about-section,
   .contact-section {
     grid-template-columns: 0.9fr 1.1fr;
