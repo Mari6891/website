@@ -50,7 +50,7 @@
 .home-shade {
   height: 100%;
   inset: 0;
-  object-fit: fill;
+  object-fit: cover;
   position: absolute;
   width: 100%;
 }
@@ -748,7 +748,7 @@
 .contact-section {
   background:
     linear-gradient(rgba(7, 37, 34, 0.35), rgba(7, 37, 34, 0.35)),
-    url('/mentifexa-bg.png') center / 100% 100% no-repeat;
+    url('/mentifexa-bg.png') center / cover no-repeat;
   color: white;
   display: grid;
   gap: clamp(3rem, 8vw, 8rem);
