@@ -349,7 +349,7 @@
 }
 
 .about-section {
-  align-items: center;
+  align-items: start;
   display: grid;
   gap: clamp(2rem, 7vw, 8rem);
   min-height: 900px;
@@ -358,6 +358,7 @@
 
 .about-photo-wrap {
   max-width: 520px;
+  margin-top: clamp(7rem, 11vw, 10rem);
   position: relative;
 }
 
@@ -1051,6 +1052,10 @@
 
   .fit-grid {
     gap: 5rem;
+  }
+
+  .about-photo-wrap {
+    margin-top: 1.5rem;
   }
 
   .about-photo-wrap > img {
