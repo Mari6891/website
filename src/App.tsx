@@ -135,7 +135,7 @@ function InsideHeader() {
 
   return (
     <header className="inside-header">
-      <a className="inside-logo" href="./">Mari Mar</a>
+      <a className="inside-logo" href="./">Menti Fexa</a>
       <nav className="inside-nav" aria-label="Content navigation">
         {menuItems.map(([label, id]) => (
           <a href={`#inside/${id}`} key={id}>{label}</a>
@@ -372,7 +372,7 @@ function InsidePage() {
       </section>
 
       <footer className="inside-footer">
-        <a href="./">Mari Mar</a>
+        <a href="./">Menti Fexa</a>
         <span>© 2025 · Coach & advisor</span>
         <SocialLinks dark />
         <div><a href="#inside/contact">Contact</a><a href="#inside/imprint">Imprint</a><a href="#inside/privacy">Privacy</a></div>
