@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 const asset = (name: string) => `${import.meta.env.BASE_URL}${name}`
 
 const menuItems = [
-  ['Do we fit?', 'fit'],
+  ['О тебе', 'fit'],
   ['About me', 'about'],
   ['Blog', 'blog'],
   ['My stories & work', 'stories'],
@@ -177,7 +177,7 @@ function InsidePage() {
       <section className="fit-section content-section" id="fit">
         <div className="section-heading centered-heading">
           <p>First things first</p>
-          <h1>We will fit together if…</h1>
+          <h1 className="fit-title">Тебе ко мне если</h1>
         </div>
         <div className="fit-grid">
           {fitCards.map((card, index) => (
