@@ -158,7 +158,7 @@ function InsidePage() {
       <section className="fit-section content-section" id="fit">
         <div className="section-heading centered-heading">
           <p>First things first</p>
-          <h1 className="fit-title">Тебе ко мне если</h1>
+          <h1 className="fit-title">Тебе ко мне, если</h1>
         </div>
         <div className="fit-grid">
           {fitCardSlots.map((number, index) => (
@@ -167,7 +167,7 @@ function InsidePage() {
               <div className="fit-card-visual" aria-hidden="true" />
             </article>
           ))}
-          <aside className="fit-test-card">
+          <div className="fit-test-card">
             <p className="fit-test-eyebrow">Немного любопытства к себе</p>
             <h2>А может, пройдёшь тест?</h2>
             <p className="fit-test-lead">Как же без теста у психолога! 😉</p>
@@ -178,7 +178,7 @@ function InsidePage() {
               <p>Тогда давай знакомиться.</p>
               <a href="#inside/contact">Написать мне <Arrow diagonal /></a>
             </div>
-          </aside>
+          </div>
         </div>
       </section>
 
