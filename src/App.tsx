@@ -12,26 +12,7 @@ const menuItems = [
   ['Contact & booking', 'contact'],
 ]
 
-const fitCards = [
-  {
-    symbol: '◎',
-    title: 'You are ready to look honestly.',
-    text: 'You do not need to know the answer. Curiosity and a willingness to notice what is really happening are enough.',
-    color: '#ffce70',
-  },
-  {
-    symbol: '↗',
-    title: 'You want your own way forward.',
-    text: 'You are not looking for a formula, but for a thoughtful process that respects your experience and your pace.',
-    color: '#57a437',
-  },
-  {
-    symbol: '✦',
-    title: 'You want insight to become action.',
-    text: 'Reflection matters — and so do small, concrete experiments that create movement in everyday life.',
-    color: '#d9d5ff',
-  },
-]
+const fitCardSlots = ['01', '02', '03', '04', '05']
 
 const posts = [
   {
@@ -180,16 +161,25 @@ function InsidePage() {
           <h1 className="fit-title">Тебе ко мне если</h1>
         </div>
         <div className="fit-grid">
-          {fitCards.map((card, index) => (
-            <article className="fit-card" key={card.title}>
-              <span className="fit-icon" style={{ background: card.color }}>{card.symbol}</span>
-              <span className="card-number">0{index + 1}</span>
-              <h2>{card.title}</h2>
-              <p>{card.text}</p>
+          {fitCardSlots.map((number, index) => (
+            <article className={`fit-card fit-card-${index + 1}`} key={number} aria-label={`Карточка ${number}, место для будущих материалов`}>
+              <span className="fit-card-number">{number}</span>
+              <div className="fit-card-visual" aria-hidden="true" />
             </article>
           ))}
+          <aside className="fit-test-card">
+            <p className="fit-test-eyebrow">Немного любопытства к себе</p>
+            <h2>А может, пройдёшь тест?</h2>
+            <p className="fit-test-lead">Как же без теста у психолога! 😉</p>
+            <p className="fit-test-copy">Несколько вопросов — и немного любопытства к себе.</p>
+            <a className="fit-test-link" href="#test">Пройти тест <Arrow diagonal /></a>
+            <div className="fit-test-contact">
+              <h3>Хочешь обсудить свою ситуацию?</h3>
+              <p>Тогда давай знакомиться.</p>
+              <a href="#inside/contact">Написать мне <Arrow diagonal /></a>
+            </div>
+          </aside>
         </div>
-        <p className="fit-note">You do not need a perfectly defined goal. A sense that something needs to change is a good place to begin.</p>
       </section>
 
       <section className="about-section content-section" id="about">
