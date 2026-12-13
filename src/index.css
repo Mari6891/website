@@ -364,31 +364,32 @@
 
 .about-photo-wrap > img {
   aspect-ratio: 3 / 4;
-  border: 2px solid var(--orange);
+  border: 1px solid rgba(181, 69, 137, 0.22);
   object-fit: cover;
   width: 78%;
 }
 
 .about-quote {
-  background: #d8cbae;
-  border: 2px solid var(--orange);
+  background: rgba(248, 237, 245, 0.90);
+  border: 1px solid rgba(181, 69, 137, 0.22);
   bottom: -45px;
-  color: var(--orange);
+  box-shadow: 0 12px 34px rgba(83, 39, 72, 0.07);
+  color: #bd347f;
   min-height: 190px;
   padding: 1.4rem;
   position: absolute;
   right: -90px;
   width: 70%;
-}
-
-.about-quote span {
-  font-family: 'Instrument Serif', serif;
-  font-size: 2rem;
-  font-style: italic;
+  backdrop-filter: blur(3px);
 }
 
 .about-quote p {
-  margin-top: 0.75rem;
+  color: #bd347f;
+  font-family: 'Instrument Serif', serif;
+  font-size: clamp(1.45rem, 1.8vw, 2rem);
+  font-style: italic;
+  line-height: 1.25;
+  margin: 0;
 }
 
 .about-copy {
