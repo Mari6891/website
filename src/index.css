@@ -371,12 +371,12 @@
 .about-quote {
   background: #d8cbae;
   border: 2px solid var(--orange);
-  bottom: 3%;
+  bottom: -45px;
   color: var(--orange);
   min-height: 190px;
   padding: 1.4rem;
   position: absolute;
-  right: -30px;
+  right: -90px;
   width: 70%;
 }
 
