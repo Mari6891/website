@@ -162,9 +162,15 @@ function InsidePage() {
         </div>
         <div className="fit-grid">
           {fitCardSlots.map((number, index) => (
-            <article className={`fit-card fit-card-${index + 1}`} key={number} aria-label={`Карточка ${number}, место для будущих материалов`}>
-              <span className="fit-card-number">{number}</span>
-              <div className="fit-card-visual" aria-hidden="true" />
+            <article className={`fit-card fit-card-${index + 1}`} key={number} aria-label={index === 0 ? 'Ситуация: душа мается и ищет перемен' : `Карточка ${number}, место для будущих материалов`}>
+              {index === 0 ? (
+                <img className="fit-card-image" src={asset('fit-card-01.webp')} alt="Вроде бы всё есть, всё хорошо… А душа мается, рвётся, мечется. И сама не очень понимает, чего ей, собственно, надо." />
+              ) : (
+                <>
+                  <span className="fit-card-number">{number}</span>
+                  <div className="fit-card-visual" aria-hidden="true" />
+                </>
+              )}
             </article>
           ))}
           <div className="fit-test-card">
