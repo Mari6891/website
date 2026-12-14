@@ -165,6 +165,8 @@ function InsidePage() {
             <article className={`fit-card fit-card-${index + 1}`} key={number} aria-label={index === 0 ? 'Ситуация: душа мается и ищет перемен' : `Карточка ${number}, место для будущих материалов`}>
               {index === 0 ? (
                 <img className="fit-card-image" src={asset('fit-card-01.webp')} alt="Вроде бы всё есть, всё хорошо… А душа мается, рвётся, мечется. И сама не очень понимает, чего ей, собственно, надо." />
+              ) : index === 4 ? (
+                <img className="fit-card-image" src={asset('pictute_aboutyou5.png')} alt="Почти догоревший костёр в горах; дым складывается в вопросительный знак." />
               ) : (
                 <>
                   <span className="fit-card-number">{number}</span>
