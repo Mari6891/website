@@ -155,38 +155,48 @@ function InsidePage() {
     <main className="inside-page">
       <InsideHeader />
 
-      <section className="fit-section content-section" id="fit">
-        <div className="section-heading centered-heading">
-          <p>First things first</p>
-          <h1 className="fit-title">Тебе ко мне, если</h1>
-        </div>
-        <div className="fit-grid">
-          {fitCardSlots.map((number, index) => (
-            <article className={`fit-card fit-card-${index + 1}`} key={number} aria-label={index === 0 ? 'Ситуация: душа мается и ищет перемен' : index === 4 ? 'Ситуация: саморазвитие, перегоревший костёр и вопросительный знак' : `Карточка ${number}, место для будущих материалов`}>
-              {index === 0 ? (
-                <img className="fit-card-image" src={asset('fit-card-01.webp')} alt="Вроде бы всё есть, всё хорошо… А душа мается, рвётся, мечется. И сама не очень понимает, чего ей, собственно, надо." />
-              ) : index === 3 ? (
-                <img className="fit-card-image" src={asset('picture_about you 4.png')} alt="Иллюстрация для четвёртой карточки." />
-              ) : index === 4 ? (
-                <img className="fit-card-image" src={asset('pictute_aboutyou5.png')} alt="Почти догоревший костёр в горах; дым складывается в вопросительный знак." />
-              ) : (
-                <>
-                  <span className="fit-card-number">{number}</span>
-                  <div className="fit-card-visual" aria-hidden="true" />
-                </>
-              )}
+      <section className="fit-section content-section" id="fit" aria-labelledby="fit-title">
+        <div className="fit-inner">
+          <div className="section-heading centered-heading fit-heading">
+            <p>First things first</p>
+            <h1 className="fit-title" id="fit-title">Тебе ко мне, если</h1>
+          </div>
+
+          <div className="fit-layout">
+            <article className="fit-panel fit-panel-one">
+              <img
+                src={asset('fit-card-01.webp')}
+                alt="Вроде бы всё есть, всё хорошо… А душа мается, рвётся, мечется. И сама не очень понимает, чего ей, собственно, надо."
+              />
             </article>
-          ))}
-          <div className="fit-test-card">
-            <p className="fit-test-eyebrow">Немного любопытства к себе</p>
-            <h2>А может, пройдёшь тест?</h2>
-            <p className="fit-test-lead">Как же без теста у психолога! 😉</p>
-            <p className="fit-test-copy">Несколько вопросов — и немного любопытства к себе.</p>
-            <a className="fit-test-link" href="#test">Пройти тест <Arrow diagonal /></a>
-            <div className="fit-test-contact">
-              <h3>Хочешь обсудить свою ситуацию?</h3>
-              <p>Тогда давай знакомиться.</p>
-              <a href="#inside/contact">Написать мне <Arrow diagonal /></a>
+
+            <article className="fit-panel fit-panel-two" aria-label="Карточка 02, место для будущих материалов">
+              <span className="fit-card-number">02</span>
+            </article>
+
+            <article className="fit-panel fit-panel-three" aria-label="Карточка 03, место для будущих материалов">
+              <span className="fit-card-number">03</span>
+            </article>
+
+            <article className="fit-panel fit-panel-four">
+              <img src={asset('picture_about you 4.png')} alt="Иллюстрация для четвёртой карточки." />
+            </article>
+
+            <article className="fit-panel fit-panel-five">
+              <img src={asset('pictute_aboutyou5.png')} alt="Почти догоревший костёр в горах; дым складывается в вопросительный знак." />
+            </article>
+
+            <div className="fit-invitation">
+              <p className="fit-test-eyebrow">Немного любопытства к себе</p>
+              <h2>А может, пройдёшь тест?</h2>
+              <p className="fit-test-lead">Как же без теста у психолога! 😉</p>
+              <p className="fit-test-copy">Несколько вопросов — и немного любопытства к себе.</p>
+              <a className="fit-test-link" href="#test">Пройти тест <Arrow diagonal /></a>
+              <div className="fit-test-contact">
+                <h3>Хочешь обсудить свою ситуацию?</h3>
+                <p>Тогда давай знакомиться.</p>
+                <a href="#inside/contact">Написать мне <Arrow diagonal /></a>
+              </div>
             </div>
           </div>
         </div>
