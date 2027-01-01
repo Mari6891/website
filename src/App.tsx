@@ -4,12 +4,12 @@ const asset = (name: string) => `${import.meta.env.BASE_URL}${name}`
 
 const menuItems = [
   ['О тебе', 'fit'],
-  ['About me', 'about'],
-  ['Blog', 'blog'],
-  ['My stories & work', 'stories'],
-  ['How I work', 'approach'],
-  ['What I offer', 'offer'],
-  ['Contact & booking', 'contact'],
+  ['Обо мне', 'about'],
+  ['Блог', 'blog'],
+  ['Метафорические сказки и рассказы', 'stories'],
+  ['Мой подход', 'approach'],
+  ['Форматы работы', 'offer'],
+  ['Контакт', 'contact'],
 ]
 
 
