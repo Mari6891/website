@@ -332,9 +332,28 @@
   background: transparent;
 }
 
+/*
+ * First section: keep its content in its own stacking context.
+ * The decorative page artwork stays on the page background, behind
+ * the heading, cards and call-to-action. No translucent overlay is used.
+ */
 .fit-section {
+  background: transparent;
+  isolation: isolate;
   min-height: 100dvh;
+  opacity: 1;
   padding: clamp(5rem, 9vw, 8rem) clamp(1.2rem, 7vw, 7rem);
+  position: relative;
+  filter: none;
+  backdrop-filter: none;
+  mix-blend-mode: normal;
+  z-index: 0;
+}
+
+.fit-section > .section-heading,
+.fit-section > .fit-grid {
+  position: relative;
+  z-index: 1;
 }
 
 .fit-grid {
@@ -357,6 +376,7 @@
 }
 
 .fit-card-1 { grid-column: 1 / span 2; grid-row: 1; min-height: clamp(190px, 18vw, 230px); }
+
 .fit-card-image {
   display: block;
   height: 100%;
@@ -365,8 +385,12 @@
   object-position: center;
   position: absolute;
   width: 100%;
-  z-index: 0;
+  opacity: 1;
+  filter: none;
+  mix-blend-mode: normal;
+  z-index: 1;
 }
+
 .fit-card-2 { grid-column: 3; grid-row: 1; transform: translateY(-0.65rem); }
 .fit-card-3 { grid-column: 4; grid-row: 1 / span 2; }
 .fit-card-4 { grid-column: 1; grid-row: 2 / span 2; }
@@ -388,7 +412,7 @@
   position: absolute;
   top: 1rem;
   width: 2.35rem;
-  z-index: 1;
+  z-index: 2;
 }
 
 .fit-card-visual {
@@ -398,14 +422,16 @@
   min-height: 100%;
   position: absolute;
   width: 100%;
-  z-index: 0;
+  z-index: 1;
 }
 
-.fit-card-2 .fit-card-visual, .fit-card-4 .fit-card-visual {
+.fit-card-2 .fit-card-visual,
+.fit-card-4 .fit-card-visual {
   background: linear-gradient(155deg, #fffdfa, #eee0eb);
 }
 
-.fit-card-3 .fit-card-visual, .fit-card-5 .fit-card-visual {
+.fit-card-3 .fit-card-visual,
+.fit-card-5 .fit-card-visual {
   background: linear-gradient(135deg, #f6eff8, #fffbf7);
 }
 
@@ -421,7 +447,9 @@
   justify-content: center;
   min-width: 0;
   padding: 0.5rem clamp(0.5rem, 1.5vw, 1.25rem);
+  position: relative;
   text-shadow: 0 1px 0 rgba(255, 250, 248, 0.9);
+  z-index: 1;
 }
 
 .fit-test-eyebrow { color: #8e1b5b; font-family: 'Instrument Serif', serif; font-size: 1rem; font-style: italic; margin-bottom: 0.45rem; }
