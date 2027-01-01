@@ -12,7 +12,6 @@ const menuItems = [
   ['Contact & booking', 'contact'],
 ]
 
-const fitCardSlots = ['01', '02', '03', '04', '05']
 
 const posts = [
   {
