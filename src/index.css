@@ -221,7 +221,11 @@
 }
 
 .inside-page {
-  background: url('/layout-bg.png') center top / cover fixed no-repeat;
+  background-image: url('/layout-bg.png');
+  background-position: center top;
+  background-size: 100% auto;
+  background-repeat: repeat-y;
+  background-attachment: scroll;
   overflow: hidden;
 }
 
