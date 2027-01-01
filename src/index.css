@@ -226,7 +226,6 @@
   background-size: 100% auto;
   background-repeat: repeat-y;
   background-attachment: scroll;
-  overflow: hidden;
 }
 
 .inside-header {
